@@ -11,7 +11,7 @@
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preload" as="image" href="s2s-patch.webp">
+<link rel="preload" as="image" href="s2s-crest.webp">
 <meta name="theme-color" content="#07060A">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="S2S · Six2Strike">
@@ -20,7 +20,7 @@
 <meta property="og:url" content="https://six2strike.com/">
 <meta property="og:image" content="https://six2strike.com/og.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="S2S Six2Strike patch and flag finger tape: Rep your roots.">
+<meta property="og:image:alt" content="S2S Six2Strike crest and flag finger tape: Rep your roots.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="S2S · Rep your roots.">
 <meta name="twitter:description" content="Grappling finger tape in ten flags. Drop 01: The Flag Series.">
@@ -68,10 +68,9 @@ img{max-width:100%;height:auto}
 @keyframes draw{to{stroke-dashoffset:0}}
 @keyframes fade{to{opacity:.85}}
 
-/* belt progress: a black belt with the purple bar, filling as you scroll */
+/* belt progress: the red-and-white coral belt from the crest, filling as you scroll */
 .belt{position:fixed;left:0;right:0;top:0;height:5px;z-index:60;pointer-events:none}
-.belt i{position:absolute;left:0;top:0;bottom:0;width:calc(var(--sp,0)*100%);background:linear-gradient(90deg,#141217,#26222c);box-shadow:0 1px 0 rgba(255,255,255,.12)}
-.belt i:after{content:"";position:absolute;right:0;top:0;bottom:0;width:34px;background:var(--p);border-left:4px solid #EDEBF2;border-right:4px solid #EDEBF2;box-shadow:0 0 14px rgba(166,59,235,.8)}
+.belt i{position:absolute;left:0;top:0;bottom:0;width:calc(var(--sp,0)*100%);background:repeating-linear-gradient(90deg,#D8342C 0 56px,#F2EFE9 56px 112px);box-shadow:0 0 12px rgba(216,52,44,.45)}
 
 nav{position:fixed;inset:5px 0 auto 0;z-index:50;height:62px;display:flex;align-items:center;gap:28px;padding:0 clamp(16px,4vw,48px);background:linear-gradient(rgba(7,6,10,.86),rgba(7,6,10,.55));backdrop-filter:blur(14px) saturate(1.5);-webkit-backdrop-filter:blur(14px) saturate(1.5);border-bottom:1px solid var(--line)}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;white-space:nowrap}
@@ -234,15 +233,15 @@ footer img{width:34px;height:34px;border-radius:50%}
 <div id="intro" aria-hidden="true">
   <div class="wrapi">
     <svg viewBox="0 0 210 210"><circle cx="105" cy="105" r="101"/><circle class="draw" cx="105" cy="105" r="101"/></svg>
-    <img src="s2s-patch.webp" alt="">
+    <img src="s2s-crest.webp" alt="">
     <p>Agility · Precision · Discipline</p>
   </div>
 </div>
 <div class="belt" aria-hidden="true"><i></i></div>
 
 <nav aria-label="Main">
-  <a class="logo" href="#top" aria-label="S2S Six2Strike home"><img src="s2s-patch-160.webp" alt="" width="40" height="40"><span class="mark">S<b>2</b>S</span></a>
-  <div class="links"><a href="#series">The Flags</a><a href="#patch">The Patch</a><a href="#how">The Drop</a><a href="#gyms">Gyms</a></div>
+  <a class="logo" href="#top" aria-label="S2S Six2Strike home"><img src="s2s-crest-160.webp" alt="" width="40" height="40"><span class="mark">S<b>2</b>S</span></a>
+  <div class="links"><a href="#series">The Flags</a><a href="#patch">The Crest</a><a href="#how">The Drop</a><a href="#gyms">Gyms</a></div>
   <a class="btn sm" href="#join">Join the drop</a>
 </nav>
 
@@ -292,16 +291,16 @@ footer img{width:34px;height:34px;border-radius:50%}
     <div class="patchbox rv" id="patchbox">
       <div class="halo"></div>
       <svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="98"/></svg>
-      <img src="s2s-patch.webp" alt="The S2S Six2Strike patch: a trident, laurel branches and a black belt with a purple bar" width="720" height="720">
+      <img src="s2s-crest.webp" alt="The S2S Six2Strike crest: a trident, laurel branches and a red-and-white coral belt" width="720" height="720">
       <div class="shine"></div>
     </div>
     <div>
-      <div class="eyebrow rv">The patch</div>
-      <h2 class="rv">Every stitch<span class="pur">means something.</span></h2>
+      <div class="eyebrow rv">The crest</div>
+      <h2 class="rv">Every detail<span class="pur">means something.</span></h2>
       <div class="meanings">
         <div class="meaning stitched rv"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 44V8M24 4l-4 7h8zM12 8v10c0 4 5 7 12 7s12-3 12-7V8M12 8l-3 5M12 8l3 5M36 8l-3 5M36 8l3 5"/></svg><div><b>The trident</b><span>Three points, one target: agility, precision and relentless discipline.</span></div></div>
         <div class="meaning stitched rv"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 44C9 38 5 24 11 10M28 44c11-6 15-20 9-34"/><g fill="currentColor" stroke="none"><ellipse cx="7" cy="34" rx="2.6" ry="5.5" transform="rotate(-50 7 34)"/><ellipse cx="5" cy="24" rx="2.6" ry="5.5" transform="rotate(-20 5 24)"/><ellipse cx="7" cy="14" rx="2.4" ry="5" transform="rotate(10 7 14)"/><ellipse cx="15" cy="38" rx="2.4" ry="5" transform="rotate(-80 15 38)"/><ellipse cx="13" cy="27" rx="2.2" ry="4.6" transform="rotate(40 13 27)"/><ellipse cx="41" cy="34" rx="2.6" ry="5.5" transform="rotate(50 41 34)"/><ellipse cx="43" cy="24" rx="2.6" ry="5.5" transform="rotate(20 43 24)"/><ellipse cx="41" cy="14" rx="2.4" ry="5" transform="rotate(-10 41 14)"/><ellipse cx="33" cy="38" rx="2.4" ry="5" transform="rotate(80 33 38)"/><ellipse cx="35" cy="27" rx="2.2" ry="4.6" transform="rotate(-40 35 27)"/></g></svg><div><b>The laurel</b><span>Earned, never given. Every round you finish is a small victory.</span></div></div>
-        <div class="meaning stitched rv"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h42v8H3zM20 16h8v16h-8zM24 32l-6 12M24 32l6 12"/><path d="M36 20v8" stroke-width="5"/></svg><div><b>The belt</b><span>The long road from white to black, one stripe at a time. The purple bar is ours.</span></div></div>
+        <div class="meaning stitched rv"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h42v8H3zM20 16h8v16h-8zM24 32l-6 12M24 32l6 12"/><path d="M8 20v8M14 20v8M34 20v8M40 20v8" stroke="#E5443B" stroke-width="3.5"/></svg><div><b>The belt</b><span>Red and white: the coral belt, earned after decades on the mat. It stands for the long road, one stripe at a time.</span></div></div>
       </div>
     </div>
   </div>
@@ -365,7 +364,7 @@ footer img{width:34px;height:34px;border-radius:50%}
 
 <section class="blk join center" id="join">
   <div class="wrap">
-    <img class="seal rv" src="s2s-patch.webp" alt="" width="240" height="240">
+    <img class="seal rv" src="s2s-crest.webp" alt="" width="240" height="240">
     <div class="eyebrow rv">Drop 01</div>
     <h2 class="rv">Get it before<span class="pur">it's gone.</span></h2>
     <p class="lede rv">The flags drop one by one on Instagram first. Follow to get the drop date and every reveal.</p>
@@ -375,7 +374,7 @@ footer img{width:34px;height:34px;border-radius:50%}
 </section>
 
 <footer>
-  <div class="fb"><img src="s2s-patch-160.webp" alt=""><div><b style="color:var(--ink)">S2S · SIX2STRIKE</b><br>A Munda LLC brand · Miami, Florida</div></div>
+  <div class="fb"><img src="s2s-crest-160.webp" alt=""><div><b style="color:var(--ink)">S2S · SIX2STRIKE</b><br>A Munda LLC brand · Miami, Florida</div></div>
   <div><a href="https://www.instagram.com/six2strike/" target="_blank" rel="noopener">Instagram @six2strike</a></div>
 </footer>
 
@@ -390,7 +389,7 @@ const endIntro=()=>{intro.classList.add('out');setTimeout(()=>intro.remove(),800
 if(reduce||seen){intro.remove()}else{setTimeout(endIntro,1900);intro.addEventListener('click',endIntro)}
 
 const TW=1024, TH=160, D=TH*.86;
-const LOGO=new Image();LOGO.src='s2s-patch.webp';
+const LOGO=new Image();LOGO.src='s2s-crest.webp';
 function star(c,x,y,r,col){c.fillStyle=col;c.beginPath();for(let i=0;i<10;i++){const a=-Math.PI/2+i*Math.PI/5,rr=i%2?r*.42:r;c.lineTo(x+Math.cos(a)*rr,y+Math.sin(a)*rr)}c.closePath();c.fill()}
 function stripes(c,cols){const h=TH/cols.length;cols.forEach((k,i)=>{c.fillStyle=k;c.fillRect(0,i*h,TW,h+1)})}
 function plate(c,x,w,col){c.fillStyle=col;c.fillRect(x,0,w,TH)}
