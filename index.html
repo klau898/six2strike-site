@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Six2Strike · Drop 01: The Flag Series</title>
+<meta name="description" content="Grappling finger tape in six flags. Agility. Precision. Relentless discipline. A limited, numbered drop. Never restocked.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#08080A">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Six2Strike">
+<meta property="og:title" content="Six2Strike · Rep your roots.">
+<meta property="og:description" content="Grappling finger tape in six flags. Drop 01: The Flag Series. Limited, numbered, never restocked.">
+<meta property="og:url" content="https://klau898.github.io/six2strike-site/">
+<meta property="og:image" content="https://klau898.github.io/six2strike-site/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Six2Strike flag finger tape: Rep your roots.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Six2Strike · Rep your roots.">
+<meta name="twitter:description" content="Grappling finger tape in six flags. Drop 01: The Flag Series.">
+<meta name="twitter:image" content="https://klau898.github.io/six2strike-site/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+@property --accent{syntax:'<color>';inherits:true;initial-value:#B22234}
+@property --accent2{syntax:'<color>';inherits:true;initial-value:#3C3B6E}
+:root{
+  color-scheme:dark;
+  --bg:#08080A;--bg2:#101014;--line:rgba(255,255,255,.09);
+  --ink:#F7F5F0;--mute:#B4B4BE;--brand:#9B4DFF;--volt:#D4FF2E;--hot:#FF3B2F;--blaze:#FF8A00;
+  --accent:#B22234;--accent2:#3C3B6E;
+  --disp:"Anton",Impact,"Arial Narrow",sans-serif;
+  --body:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+  transition:--accent .9s ease,--accent2 .9s ease;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+html{background:var(--bg)}
+body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(48vw 60vh at 74% 42%,color-mix(in srgb,var(--accent) 30%,transparent),transparent 70%),radial-gradient(44vw 50vh at 18% 88%,color-mix(in srgb,var(--accent2) 26%,transparent),transparent 70%)}
+body{margin:0;background:transparent;color:var(--ink);font:16px/1.55 var(--body);overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
+
+nav{position:fixed;inset:0 0 auto 0;z-index:50;height:60px;display:flex;align-items:center;gap:28px;padding:0 clamp(16px,4vw,48px);background:linear-gradient(rgba(8,8,10,.82),rgba(8,8,10,.55));backdrop-filter:blur(14px) saturate(1.5);-webkit-backdrop-filter:blur(14px) saturate(1.5);border-bottom:1px solid var(--line)}
+.logo{font-family:var(--disp);font-size:24px;letter-spacing:.06em;text-decoration:none;white-space:nowrap}
+.logo b{color:var(--brand);font-weight:400}
+nav .links{display:flex;gap:26px;margin-left:auto}
+nav .links a{color:var(--mute);text-decoration:none;font-size:14px;font-weight:500;padding:10px 0;transition:color .2s}
+nav .links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 26px;border-radius:999px;background:var(--volt);color:#0A0A0C;font-weight:700;font-size:15px;border:0;cursor:pointer;text-decoration:none;white-space:nowrap;transition:transform .2s,box-shadow .3s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 34px -8px var(--volt)}
+.btn:focus-visible,.chip:focus-visible,.card:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.btn.sm{min-height:38px;padding:0 18px;font-size:14px}
+.quiet{color:var(--ink);opacity:.8;text-decoration:none;font-weight:600;font-size:15px;border-bottom:1px solid rgba(255,255,255,.3);padding-bottom:2px}
+.quiet:hover{opacity:1}
+@media (max-width:760px){nav .links{display:none}nav .btn{margin-left:auto}}
+
+.stage{position:relative}
+
+.panels{position:relative;z-index:2;max-width:760px}
+.stick{position:sticky;top:0;height:100svh;margin-bottom:-100svh;z-index:1}
+.stick:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(8,8,10,.82) 0%,rgba(8,8,10,.45) 42%,transparent 70%)}
+.stick canvas{position:relative}
+.stick canvas{width:100%;height:100%;display:block;opacity:.82}
+.fallback{display:none;position:absolute;inset:0;align-items:center;justify-content:center}
+.fallback img{width:80%;transform:rotate(-14deg);border-radius:6px;box-shadow:0 30px 60px rgba(0,0,0,.6)}
+.no3d .fallback{display:flex}
+.panel{text-shadow:0 2px 28px rgba(0,0,0,.65);min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:110px clamp(20px,5vw,72px) 70px}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+.eyebrow i{font-style:normal;color:var(--volt)}
+h1,h2,h3{font-family:var(--disp);font-weight:400;letter-spacing:.01em;line-height:.92;margin:14px 0 18px;text-transform:uppercase}
+h1{font-size:clamp(64px,10.5vw,168px)}
+h2{font-size:clamp(56px,8.5vw,136px)}
+.lede{font-size:clamp(17px,1.6vw,21px);color:#D4D2CC;max-width:30ch;margin:0 0 30px}
+.hero h1 span,.hot{display:block;background:linear-gradient(90deg,var(--hot),var(--blaze));-webkit-background-clip:text;background-clip:text;color:transparent}
+.row{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
+.chip{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 16px 0 8px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--ink);font:600 14px var(--body);cursor:pointer;transition:background .2s,border-color .2s}
+.chip:hover,.chip.on{background:rgba(212,255,46,.1);border-color:var(--volt)}
+.chip canvas{width:32px;height:32px}
+.num{font-family:var(--disp);font-size:clamp(18px,1.6vw,22px);color:var(--volt);letter-spacing:.08em}
+.flagp .nick{font-size:clamp(20px,2vw,26px);font-weight:700;margin:-6px 0 14px}
+.flagp p{color:#CFCDC6;max-width:34ch;margin:0 0 28px;font-size:17px}
+.swatches{display:flex;gap:8px;margin:0 0 30px}
+.swatches span{width:34px;height:10px;border-radius:5px;box-shadow:0 0 0 1px rgba(255,255,255,.15)}
+.scrollcue{margin-top:46px;font-size:13px;color:var(--mute);display:flex;align-items:center;gap:10px}
+.scrollcue:before{content:"";width:1px;height:38px;background:linear-gradient(var(--ink),transparent);animation:cue 1.8s ease-in-out infinite}
+@keyframes cue{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+.progress{position:sticky;bottom:26px;margin:-29px 0 26px clamp(20px,5vw,72px);display:flex;gap:6px;z-index:3;height:3px}
+.progress i{width:28px;height:3px;border-radius:2px;background:rgba(255,255,255,.18);transition:background .3s,width .3s}
+.progress i.on{background:var(--volt);width:44px}
+
+@media (max-width:860px){
+  .stick:after{background:linear-gradient(180deg,transparent 30%,rgba(8,8,10,.55) 55%,rgba(8,8,10,.9) 100%)}
+  .panel{min-height:100svh;justify-content:flex-end;padding:42svh 20px 56px}
+  .lede,.flagp p{max-width:none}
+  .progress{display:none}
+  h1{font-size:clamp(56px,17vw,96px)}
+  h2{font-size:clamp(48px,14vw,84px)}
+}
+
+.bands{position:relative;height:clamp(300px,44vw,520px);overflow:hidden;display:grid;place-items:center;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg2)}
+.band{position:absolute;left:-10%;width:120%;height:clamp(54px,7vw,92px);background-repeat:repeat-x;background-size:auto 100%;box-shadow:0 18px 40px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.25)}
+.band.a{transform:rotate(-7deg) translateY(-70%);animation:slideL 40s linear infinite}
+.band.b{transform:rotate(5deg);animation:slideR 46s linear infinite}
+.band.c{transform:rotate(-2deg) translateY(150%);animation:slideL 56s linear infinite}
+@keyframes slideL{to{background-position-x:-2048px}}
+@keyframes slideR{to{background-position-x:2048px}}
+.bands h2{position:relative;z-index:2;text-align:center;font-size:clamp(46px,8vw,120px);text-shadow:0 6px 40px rgba(0,0,0,.9);margin:0;padding:0 16px}
+
+section.blk{padding:clamp(90px,12vw,160px) clamp(20px,5vw,72px)}
+.wrap{max-width:1240px;margin:0 auto}
+.center{text-align:center}
+.center .lede{margin-left:auto;margin-right:auto;max-width:44ch}
+
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:54px}
+@media (max-width:980px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.grid{grid-template-columns:minmax(0,1fr)}}
+.card{position:relative;border-radius:24px;background:linear-gradient(160deg,#17171C,#0E0E12);border:1px solid var(--line);padding:26px;overflow:hidden;cursor:pointer;transition:transform .35s cubic-bezier(.2,.8,.2,1),border-color .3s;text-align:left;color:var(--ink);font:inherit}
+.card:hover{transform:translateY(-6px);border-color:rgba(255,255,255,.28)}
+.card .rollimg{width:88%;aspect-ratio:1;margin:6px auto 18px;display:block;filter:drop-shadow(0 24px 30px rgba(0,0,0,.6));transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.card:hover .rollimg{transform:rotate(-8deg) scale(1.08)}
+.card b{display:block;font-family:var(--disp);font-weight:400;font-size:34px;text-transform:uppercase;letter-spacing:.02em;line-height:1}
+.card small{color:var(--mute);font-size:14px}
+.card .tag{position:absolute;top:18px;right:18px;font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--mute)}
+
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;margin-top:56px;border-radius:24px;overflow:hidden}
+@media (max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.steps{grid-template-columns:minmax(0,1fr)}}
+.step{background:#121216;padding:34px 28px;min-height:230px;display:flex;flex-direction:column}
+.step em{font-style:normal;font-family:var(--disp);font-size:56px;line-height:1;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.45)}
+.step b{font-size:20px;margin:auto 0 8px}
+.step span{color:var(--mute);font-size:15px}
+
+.cartel{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:36px}
+.cartel span{padding:14px 22px;border-radius:999px;border:1px dashed rgba(155,77,255,.55);color:#CDB4FF;font-weight:600;letter-spacing:.04em;background:rgba(155,77,255,.06)}
+
+.form{display:grid;gap:12px;max-width:560px;margin:36px auto 0;text-align:left}
+.form.inline{grid-template-columns:minmax(0,1fr) auto;max-width:620px}
+@media (max-width:560px){.form.inline{grid-template-columns:minmax(0,1fr)}}
+.form label{font-size:13px;font-weight:600;color:var(--mute)}
+.form input,.form select{width:100%;min-height:52px;border-radius:14px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.04);color:var(--ink);padding:0 18px;font:16px var(--body)}
+.form select option{background:#111}
+.fine{font-size:13px;color:var(--mute);margin-top:14px}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,6vw,90px);align-items:center}
+@media (max-width:860px){.split{grid-template-columns:minmax(0,1fr)}}
+.join{background:radial-gradient(70vw 50vh at 50% 100%,color-mix(in srgb,var(--accent) 22%,transparent),transparent 70%),var(--bg)}
+.story h2{font-size:clamp(44px,7vw,110px)}
+
+footer{border-top:1px solid var(--line);padding:46px clamp(20px,5vw,72px);color:var(--mute);font-size:14px;display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between}
+.toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,160%);background:#16161B;border:1px solid rgba(255,255,255,.2);padding:14px 20px;border-radius:14px;z-index:60;transition:transform .35s;max-width:calc(100vw - 32px)}
+.toast.show{transform:translate(-50%,0)}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+.sr{position:absolute;left:-9999px}
+</style>
+</head>
+<body>
+
+<nav aria-label="Main">
+  <a class="logo" href="#top">SIX<b>2</b>STRIKE</a>
+  <div class="links"><a href="#series">The Flag Series</a><a href="#how">How drops work</a><a href="#gyms">Gyms</a><a href="#why">Story</a></div>
+  <a class="btn sm" href="#join">Join the drop</a>
+</nav>
+
+<div class="stage" id="top">
+  <div class="stick" aria-hidden="true">
+    <canvas id="gl"></canvas>
+    <div class="fallback"><img id="fbimg" alt=""></div>
+  </div>
+  <div class="panels" id="panels">
+    <div class="panel hero" data-flag="0">
+      <div class="eyebrow rv">Drop 01 · <i>The Flag Series</i></div>
+      <h1 class="rv">Rep your<span>roots.</span></h1>
+      <p class="lede rv">Grappling finger tape in six flags. A limited, numbered drop. Never restocked.</p>
+      <div class="row rv"><a class="btn" href="#join">Get early access</a><a class="quiet" href="#series">See all six</a></div>
+      <div class="chips rv" id="chips" role="group" aria-label="Pick a flag"></div>
+      <div class="scrollcue rv">Scroll to unroll</div>
+    </div>
+    <div class="panel" id="why">
+      <div class="eyebrow rv">Why <i>Six2Strike</i></div>
+      <h2 class="rv">Agility.<br>Precision.<span class="hot">Relentless discipline.</span></h2>
+      <p class="lede rv" style="max-width:40ch">Six2Strike is sports tape made for every field and every mat. We exist to bring more awareness of, and more care for, everyone who practices a contact sport: the people who show up, roll, get up and come back tomorrow.</p>
+      <div class="row rv"><a class="btn" href="https://www.instagram.com/six2strike/" target="_blank" rel="noopener">Join the team</a><a class="quiet" href="#flag-usa">Meet the flags</a></div>
+    </div>
+  </div>
+  <div class="progress" id="prog" aria-hidden="true"></div>
+</div>
+
+<div class="bands" aria-label="Every field. Every mat.">
+  <div class="band a" id="bandA"></div>
+  <div class="band b" id="bandB"></div>
+  <div class="band c" id="bandC"></div>
+  <h2 class="rv">Every field.<br>Every mat.</h2>
+</div>
+
+<section class="blk" id="series">
+  <div class="wrap center">
+    <div class="eyebrow rv">Six rolls · one drop</div>
+    <h2 class="rv">Pick your flag.</h2>
+    <p class="lede rv">Or collect all six. Every roll is part of a numbered run. When the cap sells out, that design is gone.</p>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<section class="blk" id="how" style="background:var(--bg2)">
+  <div class="wrap">
+    <div class="eyebrow rv">No games</div>
+    <h2 class="rv">How the drop works.</h2>
+    <div class="steps">
+      <div class="step rv"><em>01</em><b>Waitlist first</b><span>The list gets 24 hours of early access before the public.</span></div>
+      <div class="step rv"><em>02</em><b>A real cap</b><span>The cap is the number of rolls we produce. Nothing invented, nothing restocked.</span></div>
+      <div class="step rv"><em>03</em><b>Price and date up front</b><span>Total price, shipping cost and ship date shown before checkout.</span></div>
+      <div class="step rv"><em>04</em><b>Late? Your call.</b><span>If anything slips, you get a new date or a full refund.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="blk center">
+  <div class="wrap">
+    <div class="eyebrow rv">Next drop</div>
+    <h2 class="rv">Pressure Cartel.</h2>
+    <p class="lede rv">Five fighter types. Five animals. Revealed one at a time to the list.</p>
+    <div class="cartel rv"><span>The Tank</span><span>The Mauler</span><span>The Unbreakable</span><span>The Controller</span><span>The Constrictor</span></div>
+  </div>
+</section>
+
+<section class="blk" id="gyms" style="background:var(--bg2)">
+  <div class="wrap split">
+    <div>
+      <div class="eyebrow rv">For academies</div>
+      <h2 class="rv">Tape the whole team.</h2>
+      <p class="lede rv">Front-desk packs at wholesale pricing, or custom tape with your academy's own logo, made to order and shipped straight to your gym.</p>
+    </div>
+    <div class="rv"><a class="btn" href="https://www.instagram.com/six2strike/" target="_blank" rel="noopener">Message us on Instagram</a><p class="fine">Tell us your academy and what you need. You must own your logo or have written permission to use it.</p></div>
+  </div>
+</section>
+
+<section class="blk story center" id="story">
+  <div class="wrap">
+    <div class="eyebrow rv">Our mission</div>
+    <h2 class="rv">Train hard.<span class="hot">Take care.</span></h2>
+    <p class="lede rv">Every roll carries the same idea: the mat rewards the ones who keep showing up. Six2Strike is here for that athlete, from the first white-belt class to the last round of the day, on every field and every mat.</p>
+  </div>
+</section>
+
+<section class="blk join center" id="join">
+  <div class="wrap">
+    <div class="eyebrow rv">Drop 01</div>
+    <h2 class="rv">Get it before it's gone.</h2>
+    <p class="lede rv">Drop 01 reveals, flag by flag, on Instagram first.</p>
+    <div class="row" style="justify-content:center;margin-top:30px"><a class="btn" href="https://www.instagram.com/six2strike/" target="_blank" rel="noopener">Follow @six2strike</a></div>
+    <p class="fine">The waitlist opens with our store. Follow us to get the first drop date and every reveal.</p>
+  </div>
+</section>
+
+<footer>
+  <div><b style="color:var(--ink)">SIX2STRIKE</b> · a Munda LLC brand · Miami, Florida</div>
+  <div><a href="https://www.instagram.com/six2strike/" target="_blank" rel="noopener">Instagram @six2strike</a></div>
+</footer>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+{
+const TW=1024, TH=160;
+function star(c,x,y,r,col){c.fillStyle=col;c.beginPath();for(let i=0;i<10;i++){const a=-Math.PI/2+i*Math.PI/5,rr=i%2?r*.42:r;c.lineTo(x+Math.cos(a)*rr,y+Math.sin(a)*rr)}c.closePath();c.fill()}
+function stripes(c,cols){const h=TH/cols.length;cols.forEach((k,i)=>{c.fillStyle=k;c.fillRect(0,i*h,TW,h+1)})}
+function word(c,x,col,size=TH*.56,y=TH/2){c.save();c.fillStyle=col;c.font=`${size}px Anton, Impact, sans-serif`;c.textBaseline='middle';try{c.letterSpacing='6px'}catch(e){}c.fillText('SIX2STRIKE',x,y+2);c.restore()}
+function plate(c,x,w,col){c.fillStyle=col;c.fillRect(x,0,w,TH)}
+const FLAGS=[
+ {id:'usa',name:'USA',nick:'Stars & Stripes',line:'Red, white and navy for the American mat room. Built for open mats and long tournament days.',a:'#B22234',b:'#3C3B6E',sw:['#B22234','#FFFFFF','#3C3B6E'],edge:'#F2F2F2',
+  draw:c=>{stripes(c,['#B22234','#F7F7F7','#B22234','#F7F7F7','#B22234']);plate(c,0,470,'#3C3B6E');for(let i=0;i<3;i++)for(let j=0;j<3;j++)star(c,34+i*44+(j%2)*22,34+j*46,15,'#fff');word(c,190,'#fff');}},
+ {id:'japan',name:'Japan',nick:'Hinomaru',line:'The red sun on white, from the birthplace of judo and jiu-jitsu.',a:'#BC002D',b:'#5a0016',sw:['#FFFFFF','#BC002D'],edge:'#F4F1EA',
+  draw:c=>{c.fillStyle='#F4F1EA';c.fillRect(0,0,TW,TH);c.fillStyle='#BC002D';c.beginPath();c.arc(120,TH/2,52,0,7);c.fill();c.fillRect(0,0,TW,7);c.fillRect(0,TH-7,TW,7);word(c,230,'#BC002D');c.beginPath();c.arc(950,TH/2,26,0,7);c.fill()}},
+ {id:'cuba',name:'Cuba',nick:'La Estrella',line:'Blue stripes, red triangle and one white star. For the 305 and everywhere Cubans train.',a:'#CF142B',b:'#002A8F',sw:['#002A8F','#FFFFFF','#CF142B'],edge:'#F2F2F2',
+  draw:c=>{stripes(c,['#002A8F','#F7F7F7','#002A8F','#F7F7F7','#002A8F']);c.fillStyle='#CF142B';c.beginPath();c.moveTo(0,0);c.lineTo(170,TH/2);c.lineTo(0,TH);c.fill();star(c,58,TH/2,30,'#fff');plate(c,300,560,'#002A8F');word(c,330,'#fff')}},
+ {id:'pr',name:'Puerto Rico',nick:'Borinquen',line:'Red stripes, blue triangle and one star, for the island and its diaspora.',a:'#ED0000',b:'#0050F0',sw:['#ED0000','#FFFFFF','#0050F0'],edge:'#F2F2F2',
+  draw:c=>{stripes(c,['#ED0000','#F7F7F7','#ED0000','#F7F7F7','#ED0000']);c.fillStyle='#0050F0';c.beginPath();c.moveTo(0,0);c.lineTo(170,TH/2);c.lineTo(0,TH);c.fill();star(c,58,TH/2,30,'#fff');plate(c,300,560,'#ED0000');word(c,330,'#fff')}},
+ {id:'brazil',name:'Brazil colors',nick:'Verde-Amarelo',line:'The green and gold of jiu-jitsu’s second home, as a colorway. The flag itself stays off the tape.',a:'#009C3B',b:'#FFDF00',sw:['#009C3B','#FFDF00','#002776'],edge:'#0B7A33',
+  draw:c=>{c.fillStyle='#009C3B';c.fillRect(0,0,TW,TH);c.fillStyle='#002776';c.fillRect(0,0,TW,10);c.fillRect(0,TH-10,TW,10);c.strokeStyle='#FFDF00';c.lineWidth=14;c.lineJoin='miter';for(let k=0;k<4;k++){const x=24+k*52;c.beginPath();c.moveTo(x,28);c.lineTo(x+34,TH/2);c.lineTo(x,TH-28);c.stroke()}word(c,260,'#FFDF00')}},
+ {id:'colombia',name:'Colombia',nick:'Tricolor',line:'Yellow, blue and red, wrapped finger by finger.',a:'#FCD116',b:'#CE1126',sw:['#FCD116','#003893','#CE1126'],edge:'#F5D33A',
+  draw:c=>{c.fillStyle='#FCD116';c.fillRect(0,0,TW,TH/2);c.fillStyle='#003893';c.fillRect(0,TH/2,TW,TH/4);c.fillStyle='#CE1126';c.fillRect(0,TH*.75,TW,TH/4+1);word(c,40,'#0A0A0C',TH*.42,TH/4);word(c,560,'#0A0A0C',TH*.42,TH/4)}}
+];
+function weave(c){c.save();c.globalAlpha=.07;c.fillStyle='#000';for(let x=0;x<TW;x+=3)c.fillRect(x,0,1,TH);c.globalAlpha=.05;for(let y=0;y<TH;y+=3)c.fillRect(0,y,TW,1);c.globalAlpha=.08;for(let i=0;i<900;i++){c.fillStyle=Math.random()<.5?'#000':'#fff';c.fillRect(Math.random()*TW,Math.random()*TH,1.5,1.5)}c.restore()}
+function tile(f){const cv=document.createElement('canvas');cv.width=TW;cv.height=TH;const c=cv.getContext('2d');f.draw(c);weave(c);return cv}
+function strip(f,n=2){const cv=document.createElement('canvas'),t=tile(f);cv.width=TW*n;cv.height=TH;const c=cv.getContext('2d');for(let i=0;i<n;i++)c.drawImage(t,i*TW,0);return cv}
+function rollPic(f,size=360){const cv=document.createElement('canvas');cv.width=cv.height=size;const c=cv.getContext('2d'),R=size*.42,r=R*.6,cx=size*.44,cy=size*.44,t=tile(f);
+  // tail first, so the roll sits on top of it
+  c.save();c.translate(cx+R*.15,cy+R*.92);c.rotate(-.12);c.drawImage(t,0,0,TW*.62,TH,0,-size*.05,size*.62,size*.1);c.restore();
+  for(let rr=R;rr>r;rr-=2.2){const k=(rr-r)/(R-r);c.beginPath();c.arc(cx,cy,rr,0,7);c.fillStyle=f.sw[Math.floor(k*97)%f.sw.length];c.fill();c.strokeStyle='rgba(0,0,0,.18)';c.lineWidth=.8;c.stroke()}
+  const g=c.createRadialGradient(cx-R*.3,cy-R*.4,R*.1,cx,cy,R);g.addColorStop(0,'rgba(255,255,255,.3)');g.addColorStop(1,'rgba(0,0,0,.3)');c.fillStyle=g;c.beginPath();c.arc(cx,cy,R,0,7);c.fill();
+  c.beginPath();c.arc(cx,cy,r,0,7);c.fillStyle='#C9A77A';c.fill();c.beginPath();c.arc(cx,cy,r*.86,0,7);c.fillStyle='#0E0E12';c.fill();
+  return cv}
+
+const $=s=>document.querySelector(s);
+const panels=$('#panels'),chips=$('#chips'),grid=$('#grid'),prog=$('#prog'),jf=document.createElement('select');
+const pad=i=>String(i+1).padStart(2,'0');
+FLAGS.forEach((f,i)=>{
+  const p=document.createElement('div');p.className='panel flagp';p.dataset.flag=i;p.id='flag-'+f.id;
+  p.innerHTML=`<div class="num rv">${pad(i)} / 06</div><h2 class="rv"></h2><div class="nick rv"></div><div class="swatches rv">${f.sw.map(s=>`<span style="background:${s}"></span>`).join('')}</div><p class="rv"></p><div class="row rv"><a class="btn" href="#join" data-pick="${i}">Get this roll first</a></div>`;
+  p.querySelector('h2').textContent=f.name;p.querySelector('.nick').textContent=f.nick;p.querySelector('p').textContent=f.line;
+  panels.appendChild(p);
+  const ch=document.createElement('button');ch.type='button';ch.className='chip';ch.dataset.i=i;ch.append(rollPic(f,56),document.createTextNode(f.name));chips.appendChild(ch);
+  const cd=document.createElement('button');cd.type='button';cd.className='card rv';cd.dataset.i=i;
+  const img=document.createElement('img');img.className='rollimg';img.alt=f.name+' tape roll';
+  cd.innerHTML=`<span class="tag">${pad(i)}</span>`;cd.append(img);const b=document.createElement('b');b.textContent=f.name;const sm=document.createElement('small');sm.textContent=f.nick;cd.append(b,sm);grid.appendChild(cd);
+  prog.appendChild(document.createElement('i'));
+  const o=document.createElement('option');o.value=f.id;o.textContent=f.name+' · '+f.nick;jf.appendChild(o);
+});
+const allOpt=document.createElement('option');allOpt.textContent='All six';jf.appendChild(allOpt);
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+document.addEventListener('click',e=>{
+  const pick=e.target.closest('[data-pick]');if(pick){jf.selectedIndex=+pick.dataset.pick}
+  const go=e.target.closest('.chip,.card');if(go){document.getElementById('flag-'+FLAGS[go.dataset.i].id).scrollIntoView({behavior:reduce?'auto':'smooth'})}
+});
+function paint2D(){
+  document.querySelectorAll('.card').forEach((cd,i)=>cd.querySelector('img').src=rollPic(FLAGS[i],520).toDataURL());
+  [['#bandA',0],['#bandB',2],['#bandC',4]].forEach(([s,i])=>{$(s).style.backgroundImage=`url(${strip(FLAGS[i]).toDataURL('image/jpeg',.88)})`});
+}
+paint2D();
+
+function toast(t){const el=$('#toast');el.textContent=t;el.classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(()=>el.classList.remove('show'),3400)}
+
+
+const revealer=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');revealer.unobserve(en.target)}}),{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.rv').forEach(el=>revealer.observe(el));
+
+let current=-1, setFlag=()=>{};
+const root=document.documentElement;
+function applyCss(i){const f=FLAGS[i];root.style.setProperty('--accent',f.a);root.style.setProperty('--accent2',f.b);
+  document.querySelectorAll('.chip').forEach((c,k)=>c.classList.toggle('on',k===i));
+  [...prog.children].forEach((p,k)=>p.classList.toggle('on',k===i))}
+
+function init3D(){
+  const cv=$('#gl'),host=cv.parentElement;
+  let R; try{R=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true})}catch(e){return false}
+  if(!R.getContext())return false;
+  R.setPixelRatio(Math.min(devicePixelRatio,2));R.outputEncoding=THREE.sRGBEncoding;
+  R.toneMapping=THREE.ACESFilmicToneMapping;R.toneMappingExposure=1.05;
+  const scene=new THREE.Scene(),cam=new THREE.PerspectiveCamera(32,1,.1,50);
+  scene.add(new THREE.HemisphereLight(0xffffff,0x202030,.9));
+  const key=new THREE.DirectionalLight(0xffffff,1.6);key.position.set(3,4,5);scene.add(key);
+  const rim=new THREE.DirectionalLight(0xffffff,.9);rim.position.set(-4,1,-3);scene.add(rim);
+  const fill=new THREE.PointLight(0xffffff,.6,20);fill.position.set(-2,-2,4);scene.add(fill);
+
+  const OR=1, CR=.62, H=.36, TILE=H*TW/TH;
+  const aniso=R.capabilities.getMaxAnisotropy();
+  const cache={};
+  function texFor(i){if(cache[i])return cache[i];const f=FLAGS[i],t=tile(f);
+    const mk=()=>{const x=new THREE.CanvasTexture(t);x.wrapS=THREE.RepeatWrapping;x.anisotropy=aniso;x.encoding=THREE.sRGBEncoding;return x};
+    const side=mk();side.repeat.set(Math.round(2*Math.PI*OR/TILE),1);
+    const st=mk();
+    const fc=document.createElement('canvas');fc.width=fc.height=512;const c=fc.getContext('2d');
+    for(let r=256,k=0;r>256*CR-4;r-=1.6,k++){c.beginPath();c.arc(256,256,r,0,7);c.fillStyle=(k%9<2)?f.sw[(k/9|0)%f.sw.length]:f.edge;c.fill();c.strokeStyle=`rgba(0,0,0,${.08+Math.random()*.14})`;c.lineWidth=.9;c.stroke()}
+    const sg2=c.createRadialGradient(256,256,256*CR,256,256,256);sg2.addColorStop(0,'rgba(0,0,0,.25)');sg2.addColorStop(1,'rgba(0,0,0,0)');c.fillStyle=sg2;c.beginPath();c.arc(256,256,256,0,7);c.fill();
+    const fx=new THREE.CanvasTexture(fc);fx.encoding=THREE.sRGBEncoding;
+    return cache[i]={side,st,fx}}
+
+  const tilt=new THREE.Group(),spin=new THREE.Group();scene.add(tilt);tilt.add(spin);
+  const sideMat=new THREE.MeshStandardMaterial({roughness:.82,metalness:0});
+  const faceMat=new THREE.MeshStandardMaterial({roughness:.9,metalness:0});
+  const stripMat=new THREE.MeshStandardMaterial({roughness:.82,side:THREE.DoubleSide});
+  const sideMesh=new THREE.Mesh(new THREE.CylinderGeometry(OR,OR,H,128,1,true),sideMat);spin.add(sideMesh);
+  const ringG=new THREE.RingGeometry(CR,OR,128,1);
+  const top=new THREE.Mesh(ringG,faceMat);top.rotation.x=-Math.PI/2;top.position.y=H/2;spin.add(top);
+  const bot=new THREE.Mesh(ringG,faceMat);bot.rotation.x=Math.PI/2;bot.position.y=-H/2;spin.add(bot);
+  const card=new THREE.MeshStandardMaterial({color:0xC9A77A,roughness:.95,side:THREE.DoubleSide});
+  spin.add(new THREE.Mesh(new THREE.CylinderGeometry(CR,CR,H*1.04,96,1,true),card));
+  spin.add(new THREE.Mesh(new THREE.CylinderGeometry(CR*.88,CR*.88,H*1.04,96,1,true),new THREE.MeshStandardMaterial({color:0x8a6d48,roughness:1,side:THREE.DoubleSide})));
+  const lipG=new THREE.RingGeometry(CR*.88,CR,96,1);
+  [1,-1].forEach(s=>{const m=new THREE.Mesh(lipG,card);m.rotation.x=-s*Math.PI/2;m.position.y=s*H*.52;spin.add(m)});
+
+  const SEG=140, L=7, pos=new Float32Array((SEG+1)*6), uv=new Float32Array((SEG+1)*4), idx=[];
+  for(let i=0;i<=SEG;i++){const s=i/SEG*L, x=OR+.003+.05*s*s, z=s, tw=.5*s*s/(L*L);
+    const cy=Math.cos(tw)*H/2, cx=Math.sin(tw)*H/2;
+    pos.set([x-cx,-cy,z, x+cx,cy,z],i*6);uv.set([s/TILE,0, s/TILE,1],i*4);
+    if(i<SEG){const a=i*2;idx.push(a,a+2,a+1,a+1,a+2,a+3)}}
+  const sg=new THREE.BufferGeometry();sg.setAttribute('position',new THREE.BufferAttribute(pos,3));sg.setAttribute('uv',new THREE.BufferAttribute(uv,2));sg.setIndex(idx);sg.computeVertexNormals();
+  const tail=new THREE.Mesh(sg,stripMat);tilt.add(tail);sg.setDrawRange(0,0);
+
+  const sh=document.createElement('canvas');sh.width=sh.height=128;const sc=sh.getContext('2d'),gr=sc.createRadialGradient(64,64,4,64,64,64);gr.addColorStop(0,'rgba(0,0,0,.6)');gr.addColorStop(1,'rgba(0,0,0,0)');sc.fillStyle=gr;sc.fillRect(0,0,128,128);
+  const shadow=new THREE.Mesh(new THREE.PlaneGeometry(4.4,1.8),new THREE.MeshBasicMaterial({map:new THREE.CanvasTexture(sh),transparent:true,depthWrite:false}));shadow.rotation.x=-Math.PI/2;shadow.position.y=-1.7;scene.add(shadow);
+
+  function apply(i){const t=texFor(i);sideMat.map=t.side;faceMat.map=t.fx;stripMat.map=t.st;[sideMat,faceMat,stripMat].forEach(m=>m.needsUpdate=true)}
+  apply(0);
+
+  // render the real 3D roll once per flag for the cards and chips
+  try{
+    const SR=new THREE.WebGLRenderer({antialias:true,alpha:true,preserveDrawingBuffer:true});
+    SR.setSize(560,560,false);SR.setPixelRatio(1);SR.outputEncoding=THREE.sRGBEncoding;SR.toneMapping=THREE.ACESFilmicToneMapping;
+    const sc2=new THREE.PerspectiveCamera(30,1,.1,50);sc2.position.set(0,.3,7.2);sc2.lookAt(0,-.25,0);
+    sg.setDrawRange(0,SEG*6);shadow.visible=false;
+    tilt.rotation.set(.72,.35,-.42);tilt.position.set(-.45,.45,0);spin.rotation.y=-.6;
+    FLAGS.forEach((f,i)=>{apply(i);SR.render(scene,sc2);const url=SR.domElement.toDataURL('image/png');
+      const card=document.querySelectorAll('.card')[i];if(card)card.querySelector('img').src=url;
+      const chip=document.querySelectorAll('.chip canvas')[i];if(chip){const im=new Image();im.onload=()=>{const c=chip.getContext('2d');c.clearRect(0,0,chip.width,chip.height);c.drawImage(im,70,40,330,330,0,0,chip.width,chip.height)};im.src=url}});
+    apply(0);sg.setDrawRange(0,0);shadow.visible=true;SR.dispose();SR.forceContextLoss&&SR.forceContextLoss();
+  }catch(e){console.warn('snapshots skipped',e)}
+
+  let mobile=false;
+  function size(){const w=host.clientWidth,h=host.clientHeight;if(!w||!h)return;R.setSize(w,h,false);cam.aspect=w/h;mobile=innerWidth<=860;
+    const d=mobile?(w/h<.7?11.5:9):6.4;
+    cam.position.set(0,.2,d);cam.lookAt(0,0,0);cam.updateProjectionMatrix()}
+  const sizer=new ResizeObserver(size);sizer.observe(host);size();
+
+  let uv_p=0, lastR=OR, flip=null, grow=0, boost=0, lastY=scrollY, px=0, py=0, tx=0, ty=0, visible=true, t0=performance.now();
+  const BX=.72, BZ=-.42;
+  addEventListener('pointermove',e=>{tx=e.clientX/innerWidth-.5;ty=e.clientY/innerHeight-.5},{passive:true});
+  addEventListener('scroll',()=>{const y=scrollY;boost=Math.min(boost+Math.abs(y-lastY)*.004,6);lastY=y},{passive:true});
+  const vis=new IntersectionObserver(es=>{visible=es[0].isIntersecting});vis.observe(host.parentElement);
+
+  setFlag=i=>{if(i===current)return;const first=current<0;current=i;applyCss(i);
+    if(reduce||first){apply(i);return}
+    flip={t:0,i,swapped:false}};
+
+  const ease=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
+  function frame(now){
+    requestAnimationFrame(frame);
+    const dt=Math.min((now-t0)/1000,.05);t0=now;
+    if(!visible)return;
+    if(grow<1){grow=reduce?1:Math.min(1,grow+dt*.5)}
+    // unravel with scroll: the tail gets longer and the roll gets thinner
+    const st=host.parentElement, top0=st.offsetTop, span=Math.max(1,st.offsetHeight-innerHeight);
+    const prog=Math.min(1,Math.max(0,(scrollY-top0)/span));
+    uv_p+=(prog-uv_p)*Math.min(1,dt*6);
+    const len=(1.1+uv_p*(L-1.1))*ease(grow);
+    sg.setDrawRange(0,Math.floor(len/L*SEG)*6);
+    const rr=OR-uv_p*(OR-CR)*.55;
+    if(Math.abs(rr-lastR)>.004){lastR=rr;sideMesh.scale.set(rr/OR,1,rr/OR);
+      const ng=new THREE.RingGeometry(CR,rr,128,1);top.geometry.dispose();top.geometry=ng;bot.geometry=ng;}
+    tail.position.x=rr-OR;
+    const w=reduce?0:(.35+boost);boost*=Math.pow(.04,dt);
+    spin.rotation.y-=w*dt;
+    if(stripMat.map)stripMat.map.offset.x+=w*dt*OR/TILE;
+    let extra=0;
+    if(flip){flip.t+=dt/.9;const e=ease(Math.min(flip.t,1));extra=e*Math.PI*2;
+      if(!flip.swapped&&e>.5){apply(flip.i);flip.swapped=true}
+      if(flip.t>=1)flip=null}
+    px+=(tx-px)*.05;py+=(ty-py)*.05;
+    const fl=reduce?0:Math.sin(now/1300)*.06;
+    tilt.rotation.set(BX+py*.25,extra+px*.25,BZ-px*.3);
+    tilt.position.set(mobile?0:1.15,(mobile?1.25:.35)+fl,0);
+    R.render(scene,cam);
+  }
+  requestAnimationFrame(frame);
+  return true;
+}
+
+function start(){
+  let ok=false;
+  if(window.THREE){try{ok=init3D()}catch(e){console.error(e)}}
+  if(!ok){document.body.classList.add('no3d');setFlag=i=>{current=i;applyCss(i);$('#fbimg').src=strip(FLAGS[i]).toDataURL('image/jpeg',.88)}}
+  const po=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting&&en.target.dataset.flag!==undefined)setFlag(+en.target.dataset.flag)}),{rootMargin:'-45% 0px -45% 0px'});
+  document.querySelectorAll('.panel').forEach(p=>po.observe(p));
+  setFlag(0);
+}
+(document.fonts&&document.fonts.load?Promise.race([document.fonts.load('60px Anton'),new Promise(r=>setTimeout(r,1500))]):Promise.resolve()).then(()=>{paint2D();start()});
+}
+</script>
+</body>
+</html>
