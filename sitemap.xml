@@ -1,7 +1,115 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://six2strike.com/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://six2strike.com/terms/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://six2strike.com/privacy/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://six2strike.com/shipping/</loc><lastmod>2026-12-14</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://six2strike.com/</loc><lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://six2strike.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://six2strike.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="ht" href="https://six2strike.com/ht/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://six2strike.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://six2strike.com/"/>
+  </url>
+  <url><loc>https://six2strike.com/es/</loc><lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://six2strike.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://six2strike.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="ht" href="https://six2strike.com/ht/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://six2strike.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://six2strike.com/"/>
+  </url>
+  <url><loc>https://six2strike.com/ht/</loc><lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://six2strike.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://six2strike.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="ht" href="https://six2strike.com/ht/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://six2strike.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://six2strike.com/"/>
+  </url>
+  <url><loc>https://six2strike.com/pt/</loc><lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://six2strike.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://six2strike.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="ht" href="https://six2strike.com/ht/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://six2strike.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://six2strike.com/"/>
+  </url>
+  <url><loc>https://six2strike.com/terms/</loc><lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://six2strike.com/terms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://six2strike.com/es/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ht" href="https://six2strike.com/ht/terms/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://six2strike.com/pt/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://six2strike.com/terms/"/>
+  </url>
+  <url><loc>https://six2strike.com/es/terms/</loc><lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://six2strike.com/terms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://six2strike.com/es/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ht" href="https://six2strike.com/ht/terms/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://six2strike.com/pt/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://six2strike.com/terms/"/>
+  </url>
+  <url><loc>https://six2strike.com/ht/terms/</loc><lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://six2strike.com/terms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://six2strike.com/es/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ht" href="https://six2strike.com/ht/terms/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://six2strike.com/pt/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://six2strike.com/terms/"/>
+  </url>
+  <url><loc>https://six2strike.com/pt/terms/</loc><lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://six2strike.com/terms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://six2strike.com/es/terms/"/>
+    <xhtml:link rel="alternate" hreflang="ht" href="https://six2strike.com/ht/terms/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://six2strike.com/pt/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://six2strike.com/terms/"/>
+  </url>
+  <url><loc>https://six2strike.com/privacy/</loc><lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://six2strike.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://six2strike.com/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ht" href="https://six2strike.com/ht/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://six2strike.com/pt/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://six2strike.com/privacy/"/>
+  </url>
+  <url><loc>https://six2strike.com/es/privacy/</loc><lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://six2strike.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://six2strike.com/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ht" href="https://six2strike.com/ht/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://six2strike.com/pt/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://six2strike.com/privacy/"/>
+  </url>
+  <url><loc>https://six2strike.com/ht/privacy/</loc><lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://six2strike.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://six2strike.com/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ht" href="https://six2strike.com/ht/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://six2strike.com/pt/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://six2strike.com/privacy/"/>
+  </url>
+  <url><loc>https://six2strike.com/pt/privacy/</loc><lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://six2strike.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://six2strike.com/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ht" href="https://six2strike.com/ht/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://six2strike.com/pt/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://six2strike.com/privacy/"/>
+  </url>
+  <url><loc>https://six2strike.com/shipping/</loc><lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://six2strike.com/shipping/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://six2strike.com/es/shipping/"/>
+    <xhtml:link rel="alternate" hreflang="ht" href="https://six2strike.com/ht/shipping/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://six2strike.com/pt/shipping/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://six2strike.com/shipping/"/>
+  </url>
+  <url><loc>https://six2strike.com/es/shipping/</loc><lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://six2strike.com/shipping/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://six2strike.com/es/shipping/"/>
+    <xhtml:link rel="alternate" hreflang="ht" href="https://six2strike.com/ht/shipping/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://six2strike.com/pt/shipping/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://six2strike.com/shipping/"/>
+  </url>
+  <url><loc>https://six2strike.com/ht/shipping/</loc><lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://six2strike.com/shipping/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://six2strike.com/es/shipping/"/>
+    <xhtml:link rel="alternate" hreflang="ht" href="https://six2strike.com/ht/shipping/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://six2strike.com/pt/shipping/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://six2strike.com/shipping/"/>
+  </url>
+  <url><loc>https://six2strike.com/pt/shipping/</loc><lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://six2strike.com/shipping/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://six2strike.com/es/shipping/"/>
+    <xhtml:link rel="alternate" hreflang="ht" href="https://six2strike.com/ht/shipping/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://six2strike.com/pt/shipping/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://six2strike.com/shipping/"/>
+  </url>
 </urlset>
