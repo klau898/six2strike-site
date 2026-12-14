@@ -341,7 +341,7 @@ nav .lang .langmenu a[aria-current]{color:var(--p-hi);font-weight:700}
   <div class="rit">Choca las manos.<br>Choca los puños.</div>
   <div class="rit">Respira.</div>
   <div class="rit go">Vamos.</div>
-  <p class="lede center" style="margin:0 auto;padding:0 20px clamp(80px,10vw,130px)">Cada round empieza igual. S2S es lo primero que te pones.</p>
+  <p class="lede center" style="margin:0 auto;padding:0 20px clamp(80px,10vw,130px)">Cada round empieza igual. S2S está contigo en cada paso del camino.</p>
 </section>
 
 <section class="blk" id="how" style="background:var(--bg2)">
@@ -649,6 +649,7 @@ const logoReady=new Promise(r=>{if(LOGO.complete)r();else{LOGO.onload=LOGO.onerr
 Promise.all([fontsReady,logoReady]).then(()=>{paint2D();start()});
 }
 </script>
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "02ef8a7b994c496fb14d55de5f04a511"}'></script>
 
 <script>
 {const d=document.querySelector('nav .lang');
