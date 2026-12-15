@@ -177,6 +177,12 @@ section.blk{position:relative;padding:clamp(90px,12vw,160px) clamp(20px,5vw,72px
 .card b{display:block;font-family:var(--disp);font-style:italic;font-weight:400;font-size:clamp(24px,2.2vw,30px);text-transform:uppercase;letter-spacing:.02em;line-height:1}
 .card small{color:var(--mute);font-size:14px}
 .card .tag{position:absolute;top:18px;right:20px;font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--p-hi)}
+.reqcard{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:22px;color:var(--ink);text-decoration:none;transition:transform .35s cubic-bezier(.2,.8,.2,1),border-color .3s}
+.reqcard:hover{transform:translateY(-6px);border-color:rgba(201,133,255,.6)}
+.reqcard .plus{width:46%;aspect-ratio:1;border-radius:50%;border:2px dashed var(--p-hi);display:grid;place-items:center;font-size:clamp(44px,5vw,72px);line-height:1;color:var(--p-hi);margin:10px auto 22px;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.reqcard:hover .plus{transform:rotate(90deg) scale(1.06)}
+.reqcard b{display:block;font-family:var(--disp);font-style:italic;font-weight:400;font-size:clamp(24px,2.2vw,30px);text-transform:uppercase;letter-spacing:.02em;line-height:1;margin-bottom:6px}
+.reqcard small{color:var(--mute);font-size:14px;max-width:24ch}
 
 /* the patch */
 .patchsec{overflow:hidden}
@@ -309,8 +315,8 @@ nav .lang .langmenu a[aria-current]{color:var(--p-hi);font-weight:700}
   <div class="wrap center">
     <div class="eyebrow rv">Drop 01 · <i>Onz woulo</i></div>
     <h2 class="rv">Chwazi drapo ou.</h2>
-    <p class="lede rv">Miami antrene ansanm. Kiben, Kolonbyen, Venezwelyen, Ayisyen, Pòtoriken ak plis ankò pataje menm teren, lakou ak tatami chak swa. Chwazi rasin ou oswa kolekte tout onz yo. Chak desen se yon tiraj nimewote, e lè li fini, li fini nèt.</p>
-    <div class="grid" id="grid"></div>
+    <p class="lede rv">Miami antrene ansanm. Kiben, Kolonbyen, Venezwelyen, Ayisyen, Pòtoriken ak plis ankò pataje menm teren, lakou ak tatami chak swa. Chwazi rasin ou, kolekte tout onz yo, oswa mande pwòp drapo pa ou. Chak desen se yon tiraj nimewote, e lè li fini, li fini nèt.</p>
+    <div class="grid" id="grid"><a class="reqcard stitched rv" id="reqflag" href="https://docs.google.com/forms/d/e/1FAIpQLScmbnvWUrRg3OA6IlaETNxCxSgMMZY3CZfzEko4dXmc5cytAw/viewform" target="_blank" rel="noopener" aria-label="Mande drapo ou (li louvri fòm lis la)"><span class="plus" aria-hidden="true">+</span><b>Drapo ou?</b><small>Li pa la? Mande l. Sa moun mande plis yo ap soti an premye.</small></a></div>
   </div>
 </section>
 
@@ -401,7 +407,7 @@ nav .lang .langmenu a[aria-current]{color:var(--p-hi);font-weight:700}
     <details class="rv"><summary>Ki gwosè tep la ye?</summary><p>Tep pou dwèt ki gen anviwon yon mwatye pous (12 a 13 mm) lajè, tep espò an koton ou ka chire ak men. Detay final yo ap parèt ak drop la.</p></details>
     <details class="rv"><summary>Èske m ka mete l nan konpetisyon?</summary><p>Se chak evènman ak chak federasyon ki fè règ yo, e règ yo chanje, kidonk tcheke règ evènman ou a anvan ou konpetisyone.</p></details>
     <details class="rv"><summary>Èske jimnaz oswa ekip mwen ka kòmande pou tout moun?</summary><p>Wi. Ekri nou sou Instagram ak non jimnaz, klib oswa ekip ou ak sa ou bezwen.</p></details>
-    <details class="rv"><summary>Drapo mwen pa la. Èske n ap fè l?</summary><p>Di nou sa nan fòm lis la. Plis drapo ap vini nan lòt drop, e sa moun mande plis yo ap soti an premye.</p></details>
+    <details class="rv"><summary>Drapo mwen pa la. Èske n ap fè l?</summary><p>Mande l nan fòm lis la: gen yon kote pou drapo ou. Plis drapo ap vini nan lòt drop, e sa moun mande plis yo ap soti an premye.</p></details>
   </div>
 </section>
 <section class="blk join center" id="join">
@@ -492,6 +498,7 @@ FLAGS.forEach((f,i)=>{
   cd.innerHTML=`<span class="tag">${pad(i)}</span>`;cd.append(img);const b=document.createElement('b');b.textContent=f.name;const sm=document.createElement('small');sm.textContent=f.nick;cd.append(b,sm);grid.appendChild(cd);
   prog.appendChild(document.createElement('i'));
 });
+grid.appendChild($('#reqflag'));
 // ticker
 {const words=['Ajilite','Presizyon','Disiplin san rete','Chak teren','Chak lakou','Chak tatami','Reprezante rasin ou','Six2Strike'];const t=$('#tick');let h='';for(let k=0;k<2;k++)words.forEach(w=>h+=`<span>${w}</span><span>✦</span>`);t.innerHTML=h}
 document.addEventListener('click',e=>{

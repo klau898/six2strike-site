@@ -177,6 +177,12 @@ section.blk{position:relative;padding:clamp(90px,12vw,160px) clamp(20px,5vw,72px
 .card b{display:block;font-family:var(--disp);font-style:italic;font-weight:400;font-size:clamp(24px,2.2vw,30px);text-transform:uppercase;letter-spacing:.02em;line-height:1}
 .card small{color:var(--mute);font-size:14px}
 .card .tag{position:absolute;top:18px;right:20px;font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--p-hi)}
+.reqcard{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:22px;color:var(--ink);text-decoration:none;transition:transform .35s cubic-bezier(.2,.8,.2,1),border-color .3s}
+.reqcard:hover{transform:translateY(-6px);border-color:rgba(201,133,255,.6)}
+.reqcard .plus{width:46%;aspect-ratio:1;border-radius:50%;border:2px dashed var(--p-hi);display:grid;place-items:center;font-size:clamp(44px,5vw,72px);line-height:1;color:var(--p-hi);margin:10px auto 22px;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.reqcard:hover .plus{transform:rotate(90deg) scale(1.06)}
+.reqcard b{display:block;font-family:var(--disp);font-style:italic;font-weight:400;font-size:clamp(24px,2.2vw,30px);text-transform:uppercase;letter-spacing:.02em;line-height:1;margin-bottom:6px}
+.reqcard small{color:var(--mute);font-size:14px;max-width:24ch}
 
 /* the patch */
 .patchsec{overflow:hidden}
@@ -309,8 +315,8 @@ nav .lang .langmenu a[aria-current]{color:var(--p-hi);font-weight:700}
   <div class="wrap center">
     <div class="eyebrow rv">Drop 01 · <i>Once rollos</i></div>
     <h2 class="rv">Elige tu bandera.</h2>
-    <p class="lede rv">Miami entrena unida. Cubanos, colombianos, venezolanos, haitianos, boricuas y muchos más comparten los mismos campos, canchas y tatamis cada noche. Elige tus raíces o colecciona las once. Cada diseño es una tirada numerada, y cuando se agota, se acabó.</p>
-    <div class="grid" id="grid"></div>
+    <p class="lede rv">Miami entrena unida. Cubanos, colombianos, venezolanos, haitianos, boricuas y muchos más comparten los mismos campos, canchas y tatamis cada noche. Elige tus raíces, colecciona las once o pide tu propia bandera. Cada diseño es una tirada numerada, y cuando se agota, se acabó.</p>
+    <div class="grid" id="grid"><a class="reqcard stitched rv" id="reqflag" href="https://docs.google.com/forms/d/e/1FAIpQLScmbnvWUrRg3OA6IlaETNxCxSgMMZY3CZfzEko4dXmc5cytAw/viewform" target="_blank" rel="noopener" aria-label="Pide tu bandera (abre el formulario de la lista)"><span class="plus" aria-hidden="true">+</span><b>¿Tu bandera?</b><small>¿No está? Pídela. Las más pedidas salen primero.</small></a></div>
   </div>
 </section>
 
@@ -401,7 +407,7 @@ nav .lang .langmenu a[aria-current]{color:var(--p-hi);font-weight:700}
     <details class="rv"><summary>¿De qué tamaño es la cinta?</summary><p>Cinta para dedos de aproximadamente media pulgada (12 a 13 mm) de ancho, cinta deportiva de algodón que se corta a mano. Las especificaciones finales se publican con el drop.</p></details>
     <details class="rv"><summary>¿Puedo usarla en competencia?</summary><p>Las reglas las pone cada evento y federación, y cambian, así que revisa las reglas actuales de tu evento antes de competir.</p></details>
     <details class="rv"><summary>¿Mi gimnasio o equipo puede pedir para todos?</summary><p>Sí. Escríbenos en Instagram con el nombre de tu gimnasio, club o equipo y lo que necesitas.</p></details>
-    <details class="rv"><summary>Mi bandera no está. ¿La van a hacer?</summary><p>Dínoslo en el formulario de la lista. Vendrán más banderas en próximos drops, y las más pedidas salen primero.</p></details>
+    <details class="rv"><summary>Mi bandera no está. ¿La van a hacer?</summary><p>Pídela en el formulario de la lista: hay un espacio para tu bandera. Vendrán más banderas en próximos drops, y las más pedidas salen primero.</p></details>
   </div>
 </section>
 <section class="blk join center" id="join">
@@ -492,6 +498,7 @@ FLAGS.forEach((f,i)=>{
   cd.innerHTML=`<span class="tag">${pad(i)}</span>`;cd.append(img);const b=document.createElement('b');b.textContent=f.name;const sm=document.createElement('small');sm.textContent=f.nick;cd.append(b,sm);grid.appendChild(cd);
   prog.appendChild(document.createElement('i'));
 });
+grid.appendChild($('#reqflag'));
 // ticker
 {const words=['Agilidad','Precisión','Disciplina sin descanso','Cada campo','Cada cancha','Cada tatami','Representa tus raíces','Six2Strike'];const t=$('#tick');let h='';for(let k=0;k<2;k++)words.forEach(w=>h+=`<span>${w}</span><span>✦</span>`);t.innerHTML=h}
 document.addEventListener('click',e=>{

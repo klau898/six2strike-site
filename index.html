@@ -177,6 +177,12 @@ section.blk{position:relative;padding:clamp(90px,12vw,160px) clamp(20px,5vw,72px
 .card b{display:block;font-family:var(--disp);font-style:italic;font-weight:400;font-size:clamp(24px,2.2vw,30px);text-transform:uppercase;letter-spacing:.02em;line-height:1}
 .card small{color:var(--mute);font-size:14px}
 .card .tag{position:absolute;top:18px;right:20px;font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--p-hi)}
+.reqcard{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:22px;color:var(--ink);text-decoration:none;transition:transform .35s cubic-bezier(.2,.8,.2,1),border-color .3s}
+.reqcard:hover{transform:translateY(-6px);border-color:rgba(201,133,255,.6)}
+.reqcard .plus{width:46%;aspect-ratio:1;border-radius:50%;border:2px dashed var(--p-hi);display:grid;place-items:center;font-size:clamp(44px,5vw,72px);line-height:1;color:var(--p-hi);margin:10px auto 22px;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.reqcard:hover .plus{transform:rotate(90deg) scale(1.06)}
+.reqcard b{display:block;font-family:var(--disp);font-style:italic;font-weight:400;font-size:clamp(24px,2.2vw,30px);text-transform:uppercase;letter-spacing:.02em;line-height:1;margin-bottom:6px}
+.reqcard small{color:var(--mute);font-size:14px;max-width:24ch}
 
 /* the patch */
 .patchsec{overflow:hidden}
@@ -309,8 +315,8 @@ nav .lang .langmenu a[aria-current]{color:var(--p-hi);font-weight:700}
   <div class="wrap center">
     <div class="eyebrow rv">Drop 01 · <i>Eleven rolls</i></div>
     <h2 class="rv">Pick your flag.</h2>
-    <p class="lede rv">Miami trains together. Cuban, Colombian, Venezuelan, Haitian, Boricua and more share the same fields, courts and mats every night. Pick your roots or collect all eleven. Each design is a numbered run, and when it sells out, it's gone.</p>
-    <div class="grid" id="grid"></div>
+    <p class="lede rv">Miami trains together. Cuban, Colombian, Venezuelan, Haitian, Boricua and more share the same fields, courts and mats every night. Pick your roots, collect all eleven, or request your own flag. Each design is a numbered run, and when it sells out, it's gone.</p>
+    <div class="grid" id="grid"><a class="reqcard stitched rv" id="reqflag" href="https://docs.google.com/forms/d/e/1FAIpQLScmbnvWUrRg3OA6IlaETNxCxSgMMZY3CZfzEko4dXmc5cytAw/viewform" target="_blank" rel="noopener" aria-label="Request your flag (opens the drop list form)"><span class="plus" aria-hidden="true">+</span><b>Your flag?</b><small>Not here yet? Request it. The most-requested flags come first.</small></a></div>
   </div>
 </section>
 
@@ -401,7 +407,7 @@ nav .lang .langmenu a[aria-current]{color:var(--p-hi);font-weight:700}
     <details class="rv"><summary>What size is the tape?</summary><p>Finger tape, about half an inch (12 to 13 mm) wide, cotton athletic tape that tears by hand. Final specs go up with the drop.</p></details>
     <details class="rv"><summary>Can I wear it in competition?</summary><p>Rules are set by each event and federation and they change, so check your event's current rules before you compete.</p></details>
     <details class="rv"><summary>Can my gym or team order for everyone?</summary><p>Yes. Message us on Instagram with your gym, club or team name and what you need.</p></details>
-    <details class="rv"><summary>My flag isn't here. Will you make it?</summary><p>Tell us on the drop list form. More flags come in later drops, and the most requested go first.</p></details>
+    <details class="rv"><summary>My flag isn't here. Will you make it?</summary><p>Request it on the drop list form: there's a box for your flag. More flags come in later drops, and the most requested go first.</p></details>
   </div>
 </section>
 <section class="blk join center" id="join">
@@ -492,6 +498,7 @@ FLAGS.forEach((f,i)=>{
   cd.innerHTML=`<span class="tag">${pad(i)}</span>`;cd.append(img);const b=document.createElement('b');b.textContent=f.name;const sm=document.createElement('small');sm.textContent=f.nick;cd.append(b,sm);grid.appendChild(cd);
   prog.appendChild(document.createElement('i'));
 });
+grid.appendChild($('#reqflag'));
 // ticker
 {const words=['Agility','Precision','Relentless discipline','Every field','Every court','Every mat','Rep your roots','Six2Strike'];const t=$('#tick');let h='';for(let k=0;k<2;k++)words.forEach(w=>h+=`<span>${w}</span><span>✦</span>`);t.innerHTML=h}
 document.addEventListener('click',e=>{
