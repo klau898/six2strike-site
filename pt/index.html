@@ -435,38 +435,41 @@ const LOGO=new Image();LOGO.src='/s2s-crest.webp';
 function star(c,x,y,r,col){c.fillStyle=col;c.beginPath();for(let i=0;i<10;i++){const a=-Math.PI/2+i*Math.PI/5,rr=i%2?r*.42:r;c.lineTo(x+Math.cos(a)*rr,y+Math.sin(a)*rr)}c.closePath();c.fill()}
 function stripes(c,cols){const h=TH/cols.length;cols.forEach((k,i)=>{c.fillStyle=k;c.fillRect(0,i*h,TW,h+1)})}
 function plate(c,x,w,col){c.fillStyle=col;c.fillRect(x,0,w,TH)}
+const CW=TH; // crest block at the start of every repeat (Klau 2026-12-14: crest first, then the flag; no S2S wordmark)
+function bands(c,x,W,cols){const h=TH/cols.length;cols.forEach((k,i)=>{c.fillStyle=k;c.fillRect(x,i*h,W,h+1)})}
+function tri(c,x,col,len=170){c.fillStyle=col;c.beginPath();c.moveTo(x,0);c.lineTo(x+len,TH/2);c.lineTo(x,TH);c.fill()}
+function crestBlock(c){const g=c.createLinearGradient(0,0,0,TH);g.addColorStop(0,'#1a1622');g.addColorStop(1,'#0c0a10');c.fillStyle=g;c.fillRect(0,0,CW,TH);c.fillStyle='#762BA3';c.fillRect(CW-4,0,4,TH);const d=TH*.9;if(LOGO.complete&&LOGO.naturalWidth)c.drawImage(LOGO,(CW-4-d)/2,(TH-d)/2,d,d)}
 function badge(c,cx,cy,d){c.save();c.shadowColor='rgba(0,0,0,.55)';c.shadowBlur=8;c.beginPath();c.arc(cx,cy,d/2,0,7);c.fillStyle='#0b0b0d';c.fill();c.restore();
   if(LOGO.complete&&LOGO.naturalWidth)c.drawImage(LOGO,cx-d/2,cy-d/2,d,d)}
 function word(c,x,col,size=TH*.62,y=TH/2){c.save();c.fillStyle=col;c.font=`${size}px Anton, Impact, sans-serif`;c.textBaseline='middle';c.translate(x,y+2);c.transform(1,0,-.2,1,0,0);try{c.letterSpacing='3px'}catch(e){}c.fillText('S2S',0,0);c.restore()}
 function brand(c,x,col){badge(c,x+D/2,TH/2,D);word(c,x+D+20,col)}
 const FLAGS=[
  {id:'cuba',name:'Cuba',nick:'La Estrella Solitaria',line:'Listras azuis, um triângulo vermelho e uma estrela branca. Para o 305 e onde quer que cubanos treinem.',a:'#002A8F',b:'#CF142B',sw:['#002A8F','#FFFFFF','#CF142B'],edge:'#F2F2F2',
-  draw:c=>{stripes(c,['#002A8F','#F7F7F7','#002A8F','#F7F7F7','#002A8F']);c.fillStyle='#CF142B';c.beginPath();c.moveTo(0,0);c.lineTo(170,TH/2);c.lineTo(0,TH);c.fill();star(c,58,TH/2,30,'#fff');plate(c,230,380,'#002A8F');brand(c,250,'#fff')}},
+  draw:(c,x,W)=>{bands(c,x,W,['#002A8F','#F7F7F7','#002A8F','#F7F7F7','#002A8F']);tri(c,x,'#CF142B',190);star(c,x+64,TH/2,32,'#fff')}},
  {id:'usa',name:'EUA',nick:'Listras e Estrelas',line:'Vermelho, branco e azul-marinho. Feita para treinos longos e dias de jogo longos.',a:'#B22234',b:'#3C3B6E',sw:['#B22234','#FFFFFF','#3C3B6E'],edge:'#F2F2F2',
-  draw:c=>{stripes(c,['#B22234','#F7F7F7','#B22234','#F7F7F7','#B22234']);plate(c,0,250,'#3C3B6E');for(let i=0;i<4;i++)for(let j=0;j<3;j++)star(c,30+i*56+(j%2)*28,32+j*48,14,'#fff');plate(c,250,380,'#3C3B6E');brand(c,270,'#fff')}},
+  draw:(c,x,W)=>{bands(c,x,W,['#B22234','#F7F7F7','#B22234','#F7F7F7','#B22234','#F7F7F7','#B22234']);c.fillStyle='#3C3B6E';c.fillRect(x,0,300,TH*4/7);for(let i=0;i<6;i++)for(let j=0;j<3;j++)star(c,x+26+i*48+(j%2)*24,18+j*28,10,'#fff')}},
  {id:'colombia',name:'Colômbia',nick:'Tricolor',line:'Amarelo, azul e vermelho, enrolado dedo por dedo. Para cada colombiano na sala.',a:'#FCD116',b:'#CE1126',sw:['#FCD116','#003893','#CE1126'],edge:'#F5D33A',
-  draw:c=>{c.fillStyle='#FCD116';c.fillRect(0,0,TW,TH/2);c.fillStyle='#003893';c.fillRect(0,TH/2,TW,TH/4);c.fillStyle='#CE1126';c.fillRect(0,TH*.75,TW,TH/4+1);
-   [40,560].forEach(x=>{badge(c,x+D/2,TH/2,D);word(c,x+D+20,'#0A0A0C',TH*.42,TH/4)})}},
+  draw:(c,x,W)=>{c.fillStyle='#FCD116';c.fillRect(x,0,W,TH/2);c.fillStyle='#003893';c.fillRect(x,TH/2,W,TH/4);c.fillStyle='#CE1126';c.fillRect(x,TH*.75,W,TH/4+1)}},
  {id:'venezuela',name:'Venezuela',nick:'Las Ocho Estrellas',line:'Amarelo, azul e vermelho com o arco de oito estrelas, na versão civil sem brasão.',a:'#00247D',b:'#FFCC00',sw:['#FFCC00','#00247D','#CF142B'],edge:'#F7D34A',
-  draw:c=>{stripes(c,['#FFCC00','#00247D','#CF142B']);for(let k=0;k<8;k++){const a=(155-k*130/7)*Math.PI/180;star(c,110+Math.cos(a)*62,TH/2+46-Math.sin(a)*56,7.5,'#fff')}plate(c,240,380,'#00247D');brand(c,260,'#fff')}},
+  draw:(c,x,W)=>{bands(c,x,W,['#FFCC00','#00247D','#CF142B']);const cx=x+W/2;for(let k=0;k<8;k++){const a=(160-k*140/7)*Math.PI/180;star(c,cx+Math.cos(a)*120,TH/2+40-Math.sin(a)*48,9,'#fff')}}},
  {id:'haiti',name:'Haiti',nick:'Bleu et Rouge',line:'Azul sobre vermelho, a bandeira civil do Haiti. Para Little Haiti, North Miami e cada haitiano que rala no treino.',a:'#00209F',b:'#D21034',sw:['#00209F','#D21034'],edge:'#2A3FB8',
-  draw:c=>{stripes(c,['#00209F','#D21034']);brand(c,60,'#fff');brand(c,580,'#fff')}},
+  draw:(c,x,W)=>{bands(c,x,W,['#00209F','#D21034'])}},
  {id:'pr',name:'Porto Rico',nick:'Borinquen',line:'Listras vermelhas, um triângulo azul e uma estrela, para a ilha e sua diáspora.',a:'#ED0000',b:'#0050F0',sw:['#ED0000','#FFFFFF','#0050F0'],edge:'#F2F2F2',
-  draw:c=>{stripes(c,['#ED0000','#F7F7F7','#ED0000','#F7F7F7','#ED0000']);c.fillStyle='#0050F0';c.beginPath();c.moveTo(0,0);c.lineTo(170,TH/2);c.lineTo(0,TH);c.fill();star(c,58,TH/2,30,'#fff');plate(c,230,380,'#ED0000');brand(c,250,'#fff')}},
+  draw:(c,x,W)=>{bands(c,x,W,['#ED0000','#F7F7F7','#ED0000','#F7F7F7','#ED0000']);tri(c,x,'#0050F0',190);star(c,x+64,TH/2,32,'#fff')}},
  {id:'brazil',name:'Cores do Brasil',nick:'Verde-Amarelo',line:'O verde e amarelo da segunda casa do jiu-jitsu, como combinação de cores. A bandeira em si fica fora da fita.',a:'#009C3B',b:'#FFDF00',sw:['#009C3B','#FFDF00','#002776'],edge:'#0B7A33',
-  draw:c=>{c.fillStyle='#009C3B';c.fillRect(0,0,TW,TH);c.fillStyle='#002776';c.fillRect(0,0,TW,10);c.fillRect(0,TH-10,TW,10);c.strokeStyle='#FFDF00';c.lineWidth=14;c.lineJoin='miter';for(let k=0;k<4;k++){const x=24+k*52;c.beginPath();c.moveTo(x,28);c.lineTo(x+34,TH/2);c.lineTo(x,TH-28);c.stroke()}brand(c,260,'#FFDF00')}},
+  draw:(c,x,W)=>{c.fillStyle='#009C3B';c.fillRect(x,0,W,TH);c.fillStyle='#002776';c.fillRect(x,0,W,10);c.fillRect(x,TH-10,W,10);c.strokeStyle='#FFDF00';c.lineWidth=14;for(let k=0;k<12;k++){const xx=x+40+k*66;c.beginPath();c.moveTo(xx,30);c.lineTo(xx+34,TH/2);c.lineTo(xx,TH-30);c.stroke()}}},
  {id:'japan',name:'Japão',nick:'Hinomaru',line:'O sol vermelho sobre o branco, do berço do judô e do jiu-jitsu.',a:'#BC002D',b:'#5a0016',sw:['#FFFFFF','#BC002D'],edge:'#F4F1EA',
-  draw:c=>{c.fillStyle='#F4F1EA';c.fillRect(0,0,TW,TH);c.fillStyle='#BC002D';c.beginPath();c.arc(120,TH/2,52,0,7);c.fill();c.fillRect(0,0,TW,7);c.fillRect(0,TH-7,TW,7);brand(c,230,'#BC002D');c.fillStyle='#BC002D';c.beginPath();c.arc(930,TH/2,30,0,7);c.fill()}},
+  draw:(c,x,W)=>{c.fillStyle='#F4F1EA';c.fillRect(x,0,W,TH);c.fillStyle='#BC002D';c.beginPath();c.arc(x+W/2,TH/2,56,0,7);c.fill()}},
  {id:'honduras',name:'Honduras',nick:'Cinco Estrellas',line:'Azul e branco com cinco estrelas, para os catrachos do sul da Flórida.',a:'#0073CF',b:'#00A3E0',sw:['#0073CF','#FFFFFF'],edge:'#F2F2F2',
-  draw:c=>{stripes(c,['#0073CF','#F7F7F7','#0073CF']);[[62,-15],[62,15],[112,0],[162,-15],[162,15]].forEach(([x,dy])=>star(c,x,TH/2+dy,9,'#0073CF'));plate(c,230,380,'#0073CF');brand(c,250,'#fff')}},
+  draw:(c,x,W)=>{bands(c,x,W,['#0073CF','#F7F7F7','#0073CF']);const cx=x+W/2;[[-50,-14],[-50,14],[0,0],[50,-14],[50,14]].forEach(([dx,dy])=>star(c,cx+dx,TH/2+dy,10,'#0073CF'))}},
  {id:'peru',name:'Peru',nick:'Blanquirroja',line:'Vermelho, branco, vermelho. Para cada peruano que treina no 305.',a:'#D91023',b:'#8a0a16',sw:['#D91023','#FFFFFF'],edge:'#F2F2F2',
-  draw:c=>{c.fillStyle='#D91023';c.fillRect(0,0,TW,TH);c.fillStyle='#F7F7F7';c.fillRect(140,0,440,TH);c.fillRect(720,0,170,TH);brand(c,170,'#D91023')}},
+  draw:(c,x,W)=>{const w=W/3;c.fillStyle='#D91023';c.fillRect(x,0,W,TH);c.fillStyle='#F7F7F7';c.fillRect(x+w,0,w,TH)}},
  {id:'argentina',name:'Argentina',nick:'Albiceleste',line:'Azul-celeste e branco, sem o sol. Para cada argentino que trouxe seu jogo para Miami.',a:'#74ACDF',b:'#2F6FA8',sw:['#74ACDF','#FFFFFF'],edge:'#F2F2F2',
-  draw:c=>{stripes(c,['#74ACDF','#F7F7F7','#74ACDF']);plate(c,230,380,'#74ACDF');brand(c,250,'#fff');plate(c,760,190,'#74ACDF')}}
+  draw:(c,x,W)=>{bands(c,x,W,['#74ACDF','#F7F7F7','#74ACDF'])}}
 ];
 const N=FLAGS.length;
 function weave(c){c.save();c.globalAlpha=.07;c.fillStyle='#000';for(let x=0;x<TW;x+=3)c.fillRect(x,0,1,TH);c.globalAlpha=.05;for(let y=0;y<TH;y+=3)c.fillRect(0,y,TW,1);c.globalAlpha=.08;for(let i=0;i<900;i++){c.fillStyle=Math.random()<.5?'#000':'#fff';c.fillRect(Math.random()*TW,Math.random()*TH,1.5,1.5)}c.restore()}
-function tile(f){const cv=document.createElement('canvas');cv.width=TW;cv.height=TH;const c=cv.getContext('2d');f.draw(c);weave(c);return cv}
+function tile(f){const cv=document.createElement('canvas');cv.width=TW;cv.height=TH;const c=cv.getContext('2d');f.draw(c,CW,TW-CW);weave(c);crestBlock(c);return cv}
 function strip(f,n=2){const cv=document.createElement('canvas'),t=tile(f);cv.width=TW*n;cv.height=TH;const c=cv.getContext('2d');for(let i=0;i<n;i++)c.drawImage(t,i*TW,0);return cv}
 function rollPic(f,size=360){const cv=document.createElement('canvas');cv.width=cv.height=size;const c=cv.getContext('2d'),R=size*.42,r=R*.6,cx=size*.44,cy=size*.44,t=tile(f);
   c.save();c.translate(cx+R*.15,cy+R*.92);c.rotate(-.12);c.drawImage(t,0,0,TW*.62,TH,0,-size*.05,size*.62,size*.1);c.restore();
